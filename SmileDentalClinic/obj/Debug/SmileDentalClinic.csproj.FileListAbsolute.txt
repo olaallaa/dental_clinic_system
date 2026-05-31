@@ -1,0 +1,13 @@
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\obj\Debug\SmileDentalClinic.csproj.AssemblyReference.cache
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\obj\Debug\SmileDentalClinic.csproj.GenerateResource.cache
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\obj\Debug\SmileDentalClinic.csproj.CoreCompileInputs.cache
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\obj\Debug\SmileDentalClinic.Properties.Resources.resources
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\bin\Debug\SmileDentalClinic.exe.config
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\bin\Debug\SmileDentalClinic.exe
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\bin\Debug\SmileDentalClinic.pdb
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\obj\Debug\SmileDentalClinic.exe
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\obj\Debug\SmileDentalClinic.pdb
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\obj\Debug\SmileDentalClinic.Forms.LoginForm.resources
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\bin\Debug\EntityFramework.dll
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\bin\Debug\EntityFramework.xml
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic\SmileDentalClinic\obj\Debug\SmileDen.2A605968.Up2Date

@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{176AF8FD-D25E-4004-AD7F-E517FC54A37B}|SmileDentalClinic\\SmileDentalClinic.csproj|c:\\users\\ola\\documents\\my_stuff\\college\\second-year\\second_term\\system design\\project\\smiledentalclinic\\smiledentalclinic\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176AF8FD-D25E-4004-AD7F-E517FC54A37B}|SmileDentalClinic\\SmileDentalClinic.csproj|solutionrelative:smiledentalclinic\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176AF8FD-D25E-4004-AD7F-E517FC54A37B}|SmileDentalClinic\\SmileDentalClinic.csproj|C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\smiledentalclinic\\forms\\appointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176AF8FD-D25E-4004-AD7F-E517FC54A37B}|SmileDentalClinic\\SmileDentalClinic.csproj|solutionrelative:smiledentalclinic\\forms\\appointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176AF8FD-D25E-4004-AD7F-E517FC54A37B}|SmileDentalClinic\\SmileDentalClinic.csproj|C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\smiledentalclinic\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{176AF8FD-D25E-4004-AD7F-E517FC54A37B}|SmileDentalClinic\\SmileDentalClinic.csproj|solutionrelative:smiledentalclinic\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176AF8FD-D25E-4004-AD7F-E517FC54A37B}|SmileDentalClinic\\SmileDentalClinic.csproj|C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\smiledentalclinic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176AF8FD-D25E-4004-AD7F-E517FC54A37B}|SmileDentalClinic\\SmileDentalClinic.csproj|solutionrelative:smiledentalclinic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\SmileDentalClinic\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SmileDentalClinic\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\SmileDentalClinic\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "SmileDentalClinic\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAYwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:03:53.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppointmentForm.cs",
+              "DocumentMoniker": "C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\SmileDentalClinic\\Forms\\AppointmentForm.cs",
+              "RelativeDocumentMoniker": "SmileDentalClinic\\Forms\\AppointmentForm.cs",
+              "ToolTip": "C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\SmileDentalClinic\\Forms\\AppointmentForm.cs",
+              "RelativeToolTip": "SmileDentalClinic\\Forms\\AppointmentForm.cs",
+              "ViewState": "AgIAADQBAAAAAAAAAAAAwE0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:03:38.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\SmileDentalClinic\\App.config",
+              "RelativeDocumentMoniker": "SmileDentalClinic\\App.config",
+              "ToolTip": "C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\SmileDentalClinic\\App.config",
+              "RelativeToolTip": "SmileDentalClinic\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-11T12:02:54.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\SmileDentalClinic\\Program.cs",
+              "RelativeDocumentMoniker": "SmileDentalClinic\\Program.cs",
+              "ToolTip": "C:\\Users\\ola\\Documents\\My_stuff\\college\\second-year\\second_term\\system design\\project\\SmileDentalClinic\\SmileDentalClinic\\Program.cs",
+              "RelativeToolTip": "SmileDentalClinic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:02:26.63Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

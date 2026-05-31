@@ -1,0 +1,5 @@
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic1\SmileDentalClinic1\obj\Debug\SmileDentalClinic1.csproj.AssemblyReference.cache
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic1\SmileDentalClinic1\obj\Debug\SmileDentalClinic1.Properties.Resources.resources
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic1\SmileDentalClinic1\obj\Debug\SmileDentalClinic1.csproj.GenerateResource.cache
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic1\SmileDentalClinic1\obj\Debug\SmileDentalClinic1.csproj.CoreCompileInputs.cache
+C:\Users\ola\Documents\My_stuff\college\second-year\second_term\system design\project\SmileDentalClinic1\SmileDentalClinic1\obj\Debug\SmileDentalClinic.Properties.Resources.resources
